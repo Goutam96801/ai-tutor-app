@@ -1,9 +1,10 @@
-import React from 'react'
+import { PricingTable } from "@clerk/nextjs"
+
 
 const Subscirption = () => {
   return (
     <div>
-      
+      <PricingTable />
     </div>
   )
 }
